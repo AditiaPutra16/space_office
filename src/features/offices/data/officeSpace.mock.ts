@@ -55,7 +55,7 @@ export const officeSpaces: OfficeSpace[] = [
       {
         name: "Michael Tan",
         role: "Sales Manager",
-        photo: "/assets/images/photos/photo-13.png",
+        photo: "/assets/images/photos/photo-1.png",
       },
     ],
     isFullyBooked: true,
