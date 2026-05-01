@@ -1,0 +1,30 @@
+{
+  "Export Default Function": {
+    "scope": "typescriptreact,typescript",
+    "prefix": ["endf", "ednf"],
+    "body": [
+      "export default function ${1:ComponentName}() {",
+      "  return (",
+      "    <div>",
+      "      ${2:/* content */}",
+      "    </div>",
+      "  );",
+      "}"
+    ],
+    "description": "Export default function component with basic JSX structure"
+  },
+  "Export Default Async Function": {
+    "scope": "typescriptreact,typescript",
+    "prefix": "endaf",
+    "body": [
+      "export default async function ${1:ComponentName}() {",
+      "  return (",
+      "    <div>",
+      "      ${2:/* content */}",
+      "    </div>",
+      "  );",
+      "}"
+    ],
+    "description": "Export default async function component"
+  }
+}
